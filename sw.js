@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pet-supplies-tracker-v2';
+const CACHE_NAME = 'pet-supplies-tracker-v3';
 const ASSETS = [
   './',
   './index.html',
